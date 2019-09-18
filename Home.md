@@ -1,5 +1,9 @@
-Welcome to the AEMS-Workshop wiki!
 
-## ARCHITECTURE OVERVIEW
+
+## Live Stream Architecture Overview
 
 ![Architecture](https://user-images.githubusercontent.com/55482973/65137113-57a70500-da3b-11e9-9a8c-99ec13c4cd80.png)
+
+## VOD Architecture Overview
+
+![VOD architecture](https://user-images.githubusercontent.com/55482973/65137382-d4d27a00-da3b-11e9-933b-f9d8e0ca8327.png)
