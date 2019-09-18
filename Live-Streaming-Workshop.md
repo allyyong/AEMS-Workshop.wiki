@@ -13,6 +13,7 @@
 3. Enter application name and instance for both Destination A and B. For this workshop, we will enter:
 
 `Application name: live`
+
 `Instance: stream`
 
 4. Click Create. The input RTMP endpoints will be created. Note down the rtmp address URL, you will need this address to stream from OBS software.
